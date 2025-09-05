@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Study Planner Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🤖 AI Study Planner Assistant</h1>
+            <p>Let me help you create a personalized study schedule that actually works!</p>
+        </div>
+
+        <div class="chat-container" id="chatContainer">
+            <div class="message">
+                <div class="ai-message">
+                    <p><strong>Hi there! I'm excited to help you create a personalized study plan that actually works for your lifestyle and goals.</strong></p>
+                    <p>Please fill out the form below with your study details, and I'll generate a customized schedule that balances challenge and sustainability, includes smart break systems, and gives you clear daily targets. 📚✨</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="input-form" id="inputForm">
+            <form id="studyForm">
+                <div class="form-group">
+                    <label for="subjects">📖 What subjects or topics do you need to study?</label>
+                    <textarea id="subjects" placeholder="e.g., Mathematics, Biology, Spanish, Web Development..." rows="3" required></textarea>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="weekdayHours">⏰ Daily study hours (Weekdays)</label>
+                        <input type="number" id="weekdayHours" min="1" max="12" placeholder="2" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="weekendHours">🏖️ Daily study hours (Weekends)</label>
+                        <input type="number" id="weekendHours" min="1" max="12" placeholder="4" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="deadlines">📅 Upcoming deadlines or exams</label>
+                    <textarea id="deadlines" placeholder="e.g., Math exam on Dec 15, Spanish quiz on Dec 8..." rows="2" required></textarea>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="studyStyle">🎯 Preferred study style</label>
+                        <select id="studyStyle" required>
+                            <option value="">Choose your style...</option>
+                            <option value="short">Short sessions (25-45 mins)</option>
+                            <option value="long">Long deep-focus blocks (1-3 hours)</option>
+                            <option value="mixed">Mixed approach</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="timePreference">🌅 Time preference</label>
+                        <select id="timePreference" required>
+                            <option value="">Choose your peak time...</option>
+                            <option value="morning">Morning person</option>
+                            <option value="evening">Night owl</option>
+                            <option value="afternoon">Afternoon focused</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="commitments">📋 Other commitments to work around</label>
+                    <textarea id="commitments" placeholder="e.g., Work 9-5, gym on MWF, family dinner on Sundays..." rows="2"></textarea>
+                </div>
+
+                <button type="submit" class="btn">🚀 Generate My Personal Study Plan</button>
+            </form>
+        </div>
+
+        <div id="studyPlanResult" class="hidden"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
